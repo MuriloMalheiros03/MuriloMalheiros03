@@ -27,5 +27,5 @@
 
 ### 📫 Como me encontrar
 
-[![LinkedIn](https://shields.io)](https://linkedin.com)
+[![LinkedIn](https://shields.io)](https://www.linkedin.com/in/murilo-malheiros-a69303453/)
 [![Email](https://shields.io)](mailto:malheirosmurilo94@gmail.com)
