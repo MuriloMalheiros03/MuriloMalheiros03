@@ -1,16 +1,33 @@
-## Hi there 👋
+# 👨‍🎓 Murilo Malheiros
 
-<!--
-**MuriloMalheiros03/MuriloMalheiros03** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Estudante do 2º ano de **Desenvolvimento de Sistemas** na ETEC de Hortôlandia
+💻 Apaixonado por tecnologia, resolução de problemas e construção de aplicações web e mobile.  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tecnologias e Ferramentas
+
+Aqui estão algumas das tecnologias que venho estudando e aplicando nos meus projetos acadêmicos e pessoais:
+
+**Linguagens & Front-end:**
+![HTML5](https://shields.io)
+![CSS3](https://shields.io)
+![JavaScript](https://shields.io)
+![C#](https://shields.io)
+
+**Back-end & Banco de Dados:**
+![MySQL](https://shields.io)
+
+**Ferramentas & Versionamento:**
+![Git](https://shields.io)
+![GitHub](https://shields.io)
+![VS Code](https://shields.io)
+
+---
+
+
+
+### 📫 Como me encontrar
+
+[![LinkedIn](https://shields.io)](https://linkedin.com)
+[![Email](https://shields.io)](mailto:malheirosmurilo94@gmail.com)
