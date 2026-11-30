@@ -7,8 +7,6 @@
 
 ### 🛠️ Tecnologias e Ferramentas
 
-Aqui estão algumas das tecnologias que venho estudando e aplicando nos meus projetos acadêmicos e pessoais:
-
 **Linguagens & Front-end:**
 ![HTML5](https://shields.io)
 ![CSS3](https://shields.io)
